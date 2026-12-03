@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 519.6152 600" width="519.6152" height="600" role="img" aria-labelledby="ttl desc">
+<title id="ttl">colab</title>
+<desc id="desc">A notebook card on a hexagon whose sides are blue, red, yellow, green, red and blue. A dark header strip runs over four cells in blue, green, yellow and red. A big Quarto-blue button carrying Quarto's four-quadrant symbol sits in a bite out of the card's top corner. The word colab sits below.</desc>
+<style>
+.field{fill:#262F47} .field-s{stroke:#262F47}
+.frame{fill:#4A5878} .frame-s{stroke:#4A5878}
+.card{fill:#36425F} .card-s{stroke:#36425F}
+.head{fill:#1B2133} .head-s{stroke:#1B2133}
+.label{fill:#DCE1EB} .label-s{stroke:#DCE1EB}
+.quarto{fill:#42709B} .quarto-s{stroke:#42709B}
+.symbol{fill:#DCE1EB} .symbol-s{stroke:#DCE1EB}
+.blue{fill:#4285F4} .blue-s{stroke:#4285F4}
+.red{fill:#EA4335} .red-s{stroke:#EA4335}
+.yellow{fill:#FBBC05} .yellow-s{stroke:#FBBC05}
+.green{fill:#34A853} .green-s{stroke:#34A853}
+.type{fill:#F6E2C2} .type-s{stroke:#F6E2C2}
+.nofill{fill:none} .round{stroke-linecap:round;stroke-linejoin:round}
+
+#button,#symbol,#cell-1,#cell-2,#cell-3,#cell-4{animation-duration:8s;animation-timing-function:linear;animation-iteration-count:infinite;transform-box:view-box}
+#button{animation-name:colab-button;transform-origin:335px 162px}
+#symbol{animation-name:colab-symbol;transform-origin:335px 162px}
+#cell-1{animation-name:colab-cell-1;transform-origin:151px 233.5px}
+#cell-2{animation-name:colab-cell-2;transform-origin:151px 273.5px}
+#cell-3{animation-name:colab-cell-3;transform-origin:151px 313.5px}
+#cell-4{animation-name:colab-cell-4;transform-origin:151px 353.5px}
+@keyframes colab-button{0%{transform:scale(1)}4%{transform:scale(1)}4.5%{transform:scale(0.98)}5%{transform:scale(0.94)}5.5%{transform:scale(0.9)}6%{transform:scale(0.86)}6.5%{transform:scale(0.84)}7%{transform:scale(0.93)}7.5%{transform:scale(1)}8%{transform:scale(1.04)}8.5%{transform:scale(1.05)}9%{transform:scale(1.04)}9.5%{transform:scale(1.03)}10%{transform:scale(1.01)}10.5%{transform:scale(1)}11%{transform:scale(1)}11.5%{transform:scale(1)}12%{transform:scale(1)}12.5%{transform:scale(1)}13%{transform:scale(1)}13.5%{transform:scale(1)}14%{transform:scale(1)}14.5%{transform:scale(1)}15%{transform:scale(1)}15.5%{transform:scale(1)}16%{transform:scale(1)}16.5%{transform:scale(1)}17%{transform:scale(1)}17.5%{transform:scale(1)}18%{transform:scale(1)}18.5%{transform:scale(1)}19%{transform:scale(1)}19.5%{transform:scale(1)}20%{transform:scale(1)}100%{transform:scale(1)}}
+@keyframes colab-symbol{0%{transform:rotate(0deg) scale(1)}4%{transform:rotate(0deg) scale(1)}4.5%{transform:rotate(0.87deg) scale(0.98)}5%{transform:rotate(3.46deg) scale(0.94)}5.5%{transform:rotate(7.75deg) scale(0.9)}6%{transform:rotate(13.7deg) scale(0.86)}6.5%{transform:rotate(21.25deg) scale(0.84)}7%{transform:rotate(30.34deg) scale(0.93)}7.5%{transform:rotate(40.86deg) scale(1)}8%{transform:rotate(52.72deg) scale(1.04)}8.5%{transform:rotate(65.81deg) scale(1.05)}9%{transform:rotate(80deg) scale(1.04)}9.5%{transform:rotate(95.15deg) scale(1.03)}10%{transform:rotate(111.12deg) scale(1.01)}10.5%{transform:rotate(127.75deg) scale(1)}11%{transform:rotate(144.88deg) scale(1)}11.5%{transform:rotate(162.36deg) scale(1)}12%{transform:rotate(180deg) scale(1)}12.5%{transform:rotate(197.64deg) scale(1)}13%{transform:rotate(215.12deg) scale(1)}13.5%{transform:rotate(232.25deg) scale(1)}14%{transform:rotate(248.88deg) scale(1)}14.5%{transform:rotate(264.85deg) scale(1)}15%{transform:rotate(280deg) scale(1)}15.5%{transform:rotate(294.19deg) scale(1)}16%{transform:rotate(307.28deg) scale(1)}16.5%{transform:rotate(319.14deg) scale(1)}17%{transform:rotate(329.66deg) scale(1)}17.5%{transform:rotate(338.75deg) scale(1)}18%{transform:rotate(346.3deg) scale(1)}18.5%{transform:rotate(352.25deg) scale(1)}19%{transform:rotate(356.54deg) scale(1)}19.5%{transform:rotate(359.13deg) scale(1)}20%{transform:rotate(360deg) scale(1)}100%{transform:rotate(360deg) scale(1)}}
+@keyframes colab-cell-1{0%{transform:scale(1,1)}12.5%{transform:scale(1,1)}13%{transform:scale(0.98,1)}13.5%{transform:scale(0.94,1)}14%{transform:scale(0.86,1)}14.5%{transform:scale(0.77,1)}15%{transform:scale(0.68,1)}15.5%{transform:scale(0.59,1)}16%{transform:scale(0.51,1)}16.5%{transform:scale(0.47,1)}17%{transform:scale(0.45,1)}17.5%{transform:scale(0.47,1)}18%{transform:scale(0.51,1)}18.5%{transform:scale(0.59,1)}19%{transform:scale(0.68,1)}19.5%{transform:scale(0.77,1)}20%{transform:scale(0.86,1)}20.5%{transform:scale(0.94,1)}21%{transform:scale(0.98,1)}21.5%{transform:scale(1,1)}100%{transform:scale(1,1)}}
+@keyframes colab-cell-2{0%{transform:scale(1,1)}18.5%{transform:scale(1,1)}19%{transform:scale(0.98,1)}19.5%{transform:scale(0.94,1)}20%{transform:scale(0.86,1)}20.5%{transform:scale(0.77,1)}21%{transform:scale(0.68,1)}21.5%{transform:scale(0.59,1)}22%{transform:scale(0.51,1)}22.5%{transform:scale(0.47,1)}23%{transform:scale(0.45,1)}23.5%{transform:scale(0.47,1)}24%{transform:scale(0.51,1)}24.5%{transform:scale(0.59,1)}25%{transform:scale(0.68,1)}25.5%{transform:scale(0.77,1)}26%{transform:scale(0.86,1)}26.5%{transform:scale(0.94,1)}27%{transform:scale(0.98,1)}27.5%{transform:scale(1,1)}100%{transform:scale(1,1)}}
+@keyframes colab-cell-3{0%{transform:scale(1,1)}24.5%{transform:scale(1,1)}25%{transform:scale(0.98,1)}25.5%{transform:scale(0.94,1)}26%{transform:scale(0.86,1)}26.5%{transform:scale(0.77,1)}27%{transform:scale(0.68,1)}27.5%{transform:scale(0.59,1)}28%{transform:scale(0.51,1)}28.5%{transform:scale(0.47,1)}29%{transform:scale(0.45,1)}29.5%{transform:scale(0.47,1)}30%{transform:scale(0.51,1)}30.5%{transform:scale(0.59,1)}31%{transform:scale(0.68,1)}31.5%{transform:scale(0.77,1)}32%{transform:scale(0.86,1)}32.5%{transform:scale(0.94,1)}33%{transform:scale(0.98,1)}33.5%{transform:scale(1,1)}100%{transform:scale(1,1)}}
+@keyframes colab-cell-4{0%{transform:scale(1,1)}30.5%{transform:scale(1,1)}31%{transform:scale(0.98,1)}31.5%{transform:scale(0.94,1)}32%{transform:scale(0.86,1)}32.5%{transform:scale(0.77,1)}33%{transform:scale(0.68,1)}33.5%{transform:scale(0.59,1)}34%{transform:scale(0.51,1)}34.5%{transform:scale(0.47,1)}35%{transform:scale(0.45,1)}35.5%{transform:scale(0.47,1)}36%{transform:scale(0.51,1)}36.5%{transform:scale(0.59,1)}37%{transform:scale(0.68,1)}37.5%{transform:scale(0.77,1)}38%{transform:scale(0.86,1)}38.5%{transform:scale(0.94,1)}39%{transform:scale(0.98,1)}39.5%{transform:scale(1,1)}100%{transform:scale(1,1)}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style>
+<clipPath id="hexclip"><path d="M259.8076 0 L519.6152 150 L519.6152 450 L259.8076 600 L0 450 L0 150 Z"/></clipPath>
+<g clip-path="url(#hexclip)">
+<path class="field" d="M259.81 10.39 L510.62 155.2 L510.62 444.8 L259.81 589.61 L9 444.8 L9 155.2 Z"/>
+<clipPath id="ringclip"><path fill-rule="evenodd" clip-rule="evenodd" d="M259.8076 0 L519.6152 150 L519.6152 450 L259.8076 600 L0 450 L0 150 Z M259.81 20.78 L501.62 160.39 L501.62 439.61 L259.81 579.22 L18 439.61 L18 160.39 Z"/></clipPath>
+<g clip-path="url(#ringclip)">
+<path class="edge blue" d="M259.81 -90 L597.56 105 L597.56 495 L259.81 690 L-77.94 495 L-77.94 105 Z"/>
+<path class="edge red" d="M259.81 300 L597.56 105 L597.56 495 L570.54 510.6 Z"/>
+<path class="edge yellow" d="M259.81 300 L597.56 495 L259.81 690 L232.79 674.4 Z"/>
+<path class="edge green" d="M259.81 300 L259.81 690 L-77.94 495 L-77.94 463.8 Z"/>
+<path class="edge red" d="M259.81 300 L-77.94 495 L-77.94 105 Z"/>
+</g>
+<path class="frame" d="M153 148 L323 148 C336.26 148 347 158.74 347 172 L347 370 C347 383.26 336.26 394 323 394 L153 394 C139.74 394 129 383.26 129 370 L129 172 C129 158.74 139.74 148 153 148 Z"/>
+<path class="card" d="M153 156 L323 156 C331.84 156 339 163.16 339 172 L339 370 C339 378.84 331.84 386 323 386 L153 386 C144.16 386 137 378.84 137 370 L137 172 C137 163.16 144.16 156 153 156 Z"/>
+<path class="head" d="M153 156 L323 156 C331.84 156 339 163.16 339 172 L339 196 L137 196 L137 172 C137 163.16 144.16 156 153 156 Z"/>
+<path class="label" d="M158 170 L206 170 C208.76 170 211 172.24 211 175 L211 175 C211 177.76 208.76 180 206 180 L158 180 C155.24 180 153 177.76 153 175 L153 175 C153 172.24 155.24 170 158 170 Z"/>
+<g id="cell-1">
+<path class="blue" d="M159 220 L317 220 C321.42 220 325 223.58 325 228 L325 239 C325 243.42 321.42 247 317 247 L159 247 C154.58 247 151 243.42 151 239 L151 228 C151 223.58 154.58 220 159 220 Z"/>
+</g>
+<g id="cell-2">
+<path class="green" d="M159 260 L317 260 C321.42 260 325 263.58 325 268 L325 279 C325 283.42 321.42 287 317 287 L159 287 C154.58 287 151 283.42 151 279 L151 268 C151 263.58 154.58 260 159 260 Z"/>
+</g>
+<g id="cell-3">
+<path class="yellow" d="M159 300 L317 300 C321.42 300 325 303.58 325 308 L325 319 C325 323.42 321.42 327 317 327 L159 327 C154.58 327 151 323.42 151 319 L151 308 C151 303.58 154.58 300 159 300 Z"/>
+</g>
+<g id="cell-4">
+<path class="red" d="M159 340 L317 340 C321.42 340 325 343.58 325 348 L325 359 C325 363.42 321.42 367 317 367 L159 367 C154.58 367 151 363.42 151 359 L151 348 C151 343.58 154.58 340 159 340 Z"/>
+</g>
+<circle class="field" cx="335" cy="162" r="56"/>
+<g id="button">
+<circle class="quarto" cx="335" cy="162" r="47"/>
+</g>
+<g id="symbol">
+<path class="symbol" d="M337.64 159.36 L337.64 129.11 C353.78 130.4 366.6 143.22 367.89 159.36 Z"/>
+<path class="symbol" d="M337.64 164.64 L337.64 194.89 C353.78 193.6 366.6 180.78 367.89 164.64 Z"/>
+<path class="symbol" d="M332.36 164.64 L332.36 194.89 C316.22 193.6 303.4 180.78 302.11 164.64 Z"/>
+<path class="symbol" d="M332.36 159.36 L332.36 129.11 C316.22 130.4 303.4 143.22 302.11 159.36 Z"/>
+</g>
+<path id="wordmark" class="type" d="M181.23 474.88 Q174.99 474.88 170 472.24 Q165 469.6 162.12 464.97 Q159.25 460.33 159.25 454.5 Q159.25 448.58 162.16 443.94 Q165.08 439.31 170.08 436.63 Q175.07 433.95 181.39 433.95 Q185.95 433.95 189.7 435.47 Q193.46 436.99 196.58 440.03 L187.78 448.82 Q186.59 447.62 185.03 447.02 Q183.47 446.42 181.39 446.42 Q179.15 446.42 177.35 447.42 Q175.55 448.42 174.47 450.18 Q173.4 451.94 173.4 454.42 Q173.4 456.81 174.47 458.61 Q175.55 460.41 177.35 461.45 Q179.15 462.49 181.39 462.49 Q183.63 462.49 185.23 461.77 Q186.82 461.05 188.02 459.69 L196.9 468.48 Q193.62 471.68 189.82 473.28 Q186.03 474.88 181.23 474.88 Z M220.16 474.88 Q213.84 474.88 208.93 472.2 Q204.01 469.52 201.13 464.85 Q198.26 460.17 198.26 454.34 Q198.26 448.5 201.09 443.9 Q203.93 439.31 208.89 436.63 Q213.84 433.95 220.08 433.95 Q226.31 433.95 231.23 436.63 Q236.15 439.31 239.02 443.9 Q241.9 448.5 241.9 454.34 Q241.9 460.17 239.06 464.85 Q236.23 469.52 231.31 472.2 Q226.39 474.88 220.16 474.88 Z M220.08 462.49 Q222.4 462.49 224.12 461.49 Q225.83 460.49 226.79 458.65 Q227.75 456.81 227.75 454.42 Q227.75 452.02 226.75 450.22 Q225.75 448.42 224.08 447.42 Q222.4 446.42 220.08 446.42 Q217.84 446.42 216.08 447.46 Q214.32 448.5 213.36 450.3 Q212.4 452.1 212.4 454.5 Q212.4 456.81 213.36 458.65 Q214.32 460.49 216.08 461.49 Q217.84 462.49 220.08 462.49 Z M247.42 474 L247.42 415.73 L261.33 415.73 L261.33 474 Z M285.79 474.8 Q280.35 474.8 276.11 472.16 Q271.88 469.52 269.48 464.93 Q267.08 460.33 267.08 454.5 Q267.08 448.58 269.48 443.94 Q271.88 439.31 276.11 436.71 Q280.35 434.11 285.79 434.11 Q289.46 434.11 292.5 435.43 Q295.54 436.75 297.5 439.15 Q299.46 441.55 299.86 444.58 L299.86 464.25 Q299.46 467.37 297.5 469.72 Q295.54 472.08 292.5 473.44 Q289.46 474.8 285.79 474.8 Z M288.74 462.41 Q292.18 462.41 294.3 460.17 Q296.42 457.93 296.42 454.42 Q296.42 452.1 295.46 450.34 Q294.5 448.58 292.78 447.54 Q291.06 446.5 288.82 446.5 Q286.59 446.5 284.87 447.54 Q283.15 448.58 282.15 450.38 Q281.15 452.18 281.15 454.42 Q281.15 456.73 282.11 458.53 Q283.07 460.33 284.83 461.37 Q286.59 462.41 288.74 462.41 Z M295.86 474 L295.86 463.53 L297.86 453.94 L295.86 444.5 L295.86 434.91 L309.53 434.91 L309.53 474 Z M340.94 474.8 Q337.19 474.8 333.99 473.32 Q330.79 471.84 328.71 469.28 Q326.64 466.73 326.16 463.69 L326.16 444.58 Q326.64 441.55 328.75 439.15 Q330.87 436.75 334.07 435.43 Q337.27 434.11 340.94 434.11 Q346.62 434.11 350.94 436.71 Q355.25 439.31 357.69 443.94 Q360.13 448.58 360.13 454.5 Q360.13 460.33 357.69 464.93 Q355.25 469.52 350.94 472.16 Q346.62 474.8 340.94 474.8 Z M317.68 474 L317.68 415.73 L331.59 415.73 L331.59 444.5 L329.27 453.94 L331.27 463.53 L331.27 474 Z M338.47 462.41 Q340.7 462.41 342.42 461.37 Q344.14 460.33 345.1 458.53 Q346.06 456.73 346.06 454.42 Q346.06 452.18 345.1 450.38 Q344.14 448.58 342.38 447.54 Q340.62 446.5 338.39 446.5 Q336.15 446.5 334.43 447.54 Q332.71 448.58 331.75 450.34 Q330.79 452.1 330.79 454.42 Q330.79 456.81 331.75 458.61 Q332.71 460.41 334.47 461.41 Q336.23 462.41 338.47 462.41 Z"/>
+</g>
+</svg>

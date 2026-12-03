@@ -1,4 +1,4 @@
-# quarto-colab: A Quarto Extension for Google Colaboratory <img src="docs/quarto-colab-logo.svg" align="right" alt="Logo: A notebook going into an abstract cloud" width="150"/>
+# quarto-colab: A Quarto Extension for Google Colaboratory <picture><source media="(prefers-color-scheme: dark)" srcset="docs/quarto-colab-animated-logo-dark.svg"><img src="docs/quarto-colab-animated-logo.svg" align="right" alt="Logo: a notebook with Quarto's symbol on its button and cells in Google's four colors." width="150"/></picture>
 
 The `{quarto-colab}` extension enables Google Colab integration for your Quarto documents rendered to Juypter Notebook. It adds "Open in Colab" badges and handles the configuration of Jupyter magic commands for languages like R, SQL, and Octave, letting anyone run your notebooks in Colab with a single click.
 

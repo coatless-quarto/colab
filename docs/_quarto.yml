@@ -7,8 +7,13 @@ website:
   repo-url: https://github.com/coatless-quarto/colab/
   repo-actions: [edit, issue]
   sidebar:
-    logo: "quarto-colab-logo.svg"
-    logo-alt: "A hexagon logo for the colab extension."
+    logo:
+      light:
+        path: "quarto-colab-animated-logo.svg"
+        alt: "A hexagon logo for the colab extension."
+      dark:
+        path: "quarto-colab-animated-logo-dark.svg"
+        alt: "A hexagon logo for the colab extension."
     style: "floating"
     search: true
     tools:
